@@ -4,9 +4,9 @@ A proposed correction to Theorem 8.1 of Lariviere and Yee, including a counterex
 
 **Preprint v1 · 16 December 2026 · Not peer reviewed**
 
-[Read the four-page PDF](Chamber_Sign_v1.pdf) · [Preprint page](https://chamber-sign-tavolieri.deepcrates.chatgpt.site/) · [Cite this work](CITATION.md)
+[Read the four-page pseudonymous PDF](Chamber_Sign_v1.pdf) · [Cite this work](CITATION.md)
 
-Chris Tavolieri initiated and directed this investigation of [Lariviere and Yee, Theorem 8.1](https://doi.org/10.4153/S0008439526101647). ChatGPT generated the counterexample, mathematical arguments, draft, code and formal checks. Page 4 of the note details the scope of verification.
+C. T. Terrapin initiated and directed this investigation of [Lariviere and Yee, Theorem 8.1](https://doi.org/10.4153/S0008439526101647). ChatGPT generated the counterexample, mathematical arguments, draft, code and formal checks. Page 4 of the note details the scope of verification.
 
 ## The example
 
@@ -23,12 +23,10 @@ Lean checks the finite contradictions. The computation of the signed identity co
 
 ## Verify the PDF
 
-The [timestamp bundle](Chamber_Sign_v1_Timestamp.zip) contains the FreeTSA receipt, certificates and verification instructions. FreeTSA timestamped the [original manifest](SHA256SUMS.txt) on 16 December 2026 at 19:44:44.356 UTC. The first entry identifies the PDF. The second identifies a separately retained source archive. Leave the manifest intact to verify the receipt.
-
-From the repository directory, verify the public PDF with OpenSSL.
+The current PDF is a pseudonymous reading copy of version 1. Its identifying text and metadata were updated; the mathematical content and disclosures are unchanged. Verify this copy with:
 
 ```sh
-openssl dgst -sha256 Chamber_Sign_v1.pdf
+sha256sum -c READING_COPY_SHA256SUMS.txt
 ```
 
-Compare the digest with the first line of the manifest. For the signed verification, follow the README in the timestamp bundle. The timestamp supports the existence of the recorded files by that time. It does not certify authorship, first discovery or mathematical correctness.
+The [timestamp bundle](Chamber_Sign_v1_Timestamp.zip) and [original signed manifest](SHA256SUMS.txt) are unchanged. FreeTSA timestamped that manifest on 16 December 2026 at 19:44:44.356 UTC, identifying the original PDF and separately retained source archive. The [original PDF at its historical commit](https://github.com/CTTerrapin/singular-verma-signatures/blob/e730c2862781c0733d78889bb73d92f49595c559/Chamber_Sign_v1.pdf) is the exact file to use for that verification, not the current reading copy. Follow the instructions in the timestamp bundle for the signed verification. The timestamp supports existence of the recorded files by that time; it does not certify authorship, first discovery or mathematical correctness.
